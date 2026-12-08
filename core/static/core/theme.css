@@ -1,0 +1,121 @@
+/* ===== Wine Cannon theme: parchment, cannon red, charcoal =====
+   Paste at the END of the existing theme.css. */
+
+:root,
+:root[data-theme="light"] {
+    --bg: #e9e1c9;
+    --surface: #fbf8ee;
+    --glass: #fbf8ee;
+    --opt-bg: #fbf8ee;
+    --ghost: #fbf8ee;
+    --glass-field: #fbf8ee;
+    --field-focus: #fbf8ee;
+    --glass-hi: #f3ecd9;
+    --th: #f3ecd9;
+    --ghost-hi: #f3ecd9;
+    --kbd: #f3ecd9;
+    --hover: #f3ecd9;
+    --surface-nav: #231f1e;
+    --wine: #231f1e;
+    --charcoal: #231f1e;
+    --forest: #231f1e;
+    --side-hi: #e6dbbb;
+    --border: #ddd2b4;
+    --line: #ddd2b4;
+    --line-strong: #b3a583;
+    --text: #231f1e;
+    --accent: #231f1e;
+    --muted: #6b6154;
+    --btn: #a51e1f;
+    --btn-hi: #85181a;
+    --btn-fg: #ffffff;
+    --crimson: #a51e1f;
+    --crimson-hi: #85181a;
+    --gold: #a51e1f;
+    --copper: #a51e1f;
+    --link: #a51e1f;
+    --link-hi: #231f1e;
+    --nav-on: #f2d9d0;
+    --focus-ring: #a51e1f;
+    --focus-line: #a51e1f;
+    --loader-backdrop: #e9e1c9;
+    --bad: #b3372f;
+    --ok: #2f7a57;
+    --warn: #8a5a00;
+}
+
+:root[data-theme="dark"] {
+    --bg: #161313;
+    --surface: #231f1e;
+    --glass: #231f1e;
+    --opt-bg: #231f1e;
+    --ghost: #231f1e;
+    --glass-field: #231f1e;
+    --field-focus: #231f1e;
+    --glass-hi: #2e2927;
+    --th: #2e2927;
+    --ghost-hi: #2e2927;
+    --kbd: #2e2927;
+    --hover: #2e2927;
+    --surface-nav: #1d1919;
+    --wine: #231f1e;
+    --charcoal: #231f1e;
+    --forest: #231f1e;
+    --side-hi: #e6dbbb;
+    --border: #403836;
+    --line: #403836;
+    --line-strong: #6f6461;
+    --text: #f1ead6;
+    --accent: #f1ead6;
+    --muted: #c4baa0;
+    --btn: #a51e1f;
+    --btn-hi: #85181a;
+    --btn-fg: #ffffff;
+    --crimson: #a51e1f;
+    --crimson-hi: #85181a;
+    --gold: #e6dbbb;
+    --copper: #e6dbbb;
+    --link: #e6dbbb;
+    --link-hi: #f1ead6;
+    --nav-on: #5a1a1a;
+    --focus-ring: #e6dbbb;
+    --focus-line: #e6dbbb;
+    --loader-backdrop: #161313;
+    --bad: #ff8a80;
+    --ok: #7fd0a4;
+    --warn: #f0c46a;
+}
+
+.sidebar a.nav.on { color: #ffffff; background: var(--btn); }
+.sidebar a.nav.on::before { background: var(--side-hi); }
+.sidebar a.nav.on svg,
+.shortcuts .tile.main svg { color: var(--side-hi); }
+.sidebar .grp { color: rgba(255, 255, 255, .55); }
+.hero .big { color: var(--side-hi); }
+header .hsearch input:focus,
+input:focus,
+select:focus,
+textarea:focus { box-shadow: 0 0 0 3px var(--nav-on); }
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+.btn:focus-visible { outline-color: var(--focus-line); }
+.btn.btn-action,
+button.btn-action,
+.btn.btn-action:hover,
+button.btn-action:hover { color: var(--surface); background: var(--gold); border-color: var(--gold); }
+.btn.danger,
+button.danger { color: var(--bad); background: transparent; border: 2px solid var(--bad); }
+.btn.danger:hover,
+button.danger:hover { color: #ffffff; background: #c62828; border-color: #c62828; }
+.bottom-nav a.on { color: var(--gold); }
+
+.sidebar a.nav { color: #f1ead6; }
+th { color: #f1ead6; background: #231f1e; }
+tbody tr:nth-child(even) { background: var(--glass-hi); }
+h1,
+.hero .big,
+.kpi .val { font-family: "Minion Pro", "Palatino Linotype", Georgia, serif; }
+@media print { th { color: #000000; background: #ffffff; } }
