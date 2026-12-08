@@ -1,46 +1,13 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Django
-staticfiles/
-*.sqlite3
-db.sqlite3
-
-# Virtual environments
-venv/
-.venv/
-env/
-.build-venv/
-
-# Environment variables
 .env
+.env.*
+!.env.example
 
-# Backups
-*.bak
-*.bak_*
-*.backup
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Build files
-build/
-dist/
-*.spec.bak
-packaging/prereqs/postgresql-16.16-1-windows-x64.exe
-
-# Logs
+*.sqlite3
+*.db
+*.dump
 *.log
 
-# Backups hold the whole shop database: never commit them
+media/
+uploads/
+staticfiles/
 backups/
-*.dump
-winespos-*.zip
-`n# K8 runtime data - never upload to GitHub`n.env`n.env.*`n!.env.example`ndev.sqlite3`n*.sqlite3`nmedia/`nuploads/`nstaticfiles/`nbackups/`n*.log`n

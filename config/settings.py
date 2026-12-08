@@ -202,15 +202,36 @@ TEMPLATES = [
 # Database location:
 # POS/dev.sqlite3
 
-DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "dev.sqlite3",
-        "OPTIONS": {
-            "timeout": 20,
-        },
+
+# Database: SQLite for development, PostgreSQL for production
+DB_ENGINE = env("DB_ENGINE", "sqlite").strip().lower()
+
+if DB_ENGINE == "sqlite":
+    DATABASES = {
+        "default": {
+            "ENGINE": "django.db.backends.sqlite3",
+            "NAME": BASE_DIR / "dev.sqlite3",
+            "OPTIONS": {"timeout": 20},
+        }
     }
-}
+
+elif DB_ENGINE in ("postgres", "postgresql"):
+    DATABASES = {
+        "default": {
+            "ENGINE": "django.db.backends.postgresql",
+            "NAME": env("DB_NAME", "winespos"),
+            "USER": env("DB_USER", "winespos"),
+            "PASSWORD": env("DB_PASSWORD", ""),
+            "HOST": env("DB_HOST", "127.0.0.1"),
+            "PORT": env("DB_PORT", "5432"),
+        }
+    }
+
+else:
+    raise ImproperlyConfigured(
+        f"Unsupported DB_ENGINE: {DB_ENGINE}"
+    )
+
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
